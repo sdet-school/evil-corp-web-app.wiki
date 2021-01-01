@@ -4,4 +4,4 @@ Download Python "bindings" for Selenium. Bindings are just some code that enable
 2. Run `pip install selenium`. You should get a confirmation that Selenium was installed. If you get errors, try figuring them out.
 3. OK, which browser will you run the tests in? The easiest to get started on a Mac with is probably Safari because you don't need to install a driver and it's already installed on every Mac. Open Safari and check if you have a Develop menu item in the menu bar.  If you don’t see the Develop menu, choose Safari > Preferences, click Advanced, then select “Show Develop menu in menu bar.”
 4. Go to Develop → enable `Allow Remote Automation`.
-5. Cool. You're doing great. Now for the fun part, ready? Open Sublime Text, press "Command" + N to create a new file and copy-paste this script:
+5. Now head over to the [readme](https://github.com/sdet-school/evil-corp-web-app) to continue set up.
